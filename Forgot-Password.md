@@ -6,20 +6,22 @@ This documentation gives an overview and explanation of the "forgot password" pa
 
 FEATURES
 1.User opens "forgot password" page.
-2.The page is loaded displaying an email input,a reset button,can
-3.User Request for Password Reset: When a user forgets their password, they initiate the process by providing their email address or username.
 
-2.Email Confirmation: After receiving the user's request, the system sends a confirmation email to the provided email address. This email may contain a reset link or a one-time password (OTP).
+2.The page is loaded displaying an email input, a submit button an login
 
-3.Reset Link or OTP Generation: Depending on the implementation, a reset link with a unique token or a one-time password (OTP) is generated and included in the email. This link or OTP is used to verify the user's identity.
+3.User Request for Password Reset: When a user forgets their password, they initiate the process by providing their email address.
 
-4.User Verification: The user clicks the reset link or enters the OTP in the application to verify their identity. This step ensures that only the rightful owner of the account can reset the password.
+4.Email Confirmation: After receiving the user's request, the system sends a confirmation email to the provided email address. This email may contain a reset link or a one-time password (OTP).
 
-5.Password Reset Form: Once the user's identity is verified, they are directed to a password reset form. Here, they can enter a new password.
+5.Reset Link or OTP Generation: Depending on the implementation, a reset link with a unique token or a one-time password (OTP) is generated and included in the email. This link or OTP is used to verify the user's identity.
 
-6.Password Update: The user submits the new password, which is securely hashed and stored in the system, replacing the old password.
+6.User Verification: The user clicks the reset link or enters the OTP in the application to verify their identity. This step ensures that only the rightful owner of the account can reset the password.
 
-7.Confirmation Message: A confirmation message is displayed to the user, indicating that their password has been successfully reset.
+7.Password Reset Form: Once the user's identity is verified, they are directed to a password reset form. Here, they can enter a new password.
+
+8.Password Update: The user submits the new password, which is securely hashed and stored in the system, replacing the old password.
+
+9.Confirmation Message: A confirmation message is displayed to the user, indicating that their password has been successfully reset.
 
 
 PROGRAM FLOW   
