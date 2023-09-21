@@ -1,10 +1,14 @@
 Name: Marshalls Maina Gathukumi
 Email: mainamarshalls710@gmail.com
-FORGOT PASSWORD PAGE DOCUMENTATION
-DESCRIPTION
+
+# FORGOT PASSWORD PAGE DOCUMENTATION
+
+**DESCRIPTION**
+
 This documentation gives an overview and explanation of the "forgot password" page. This page provides a user interface(UI) which allows users to reset their password when they forget, this is achieved by entering their email(user) to receive a reset code which is used to verify before updating password.
 
-FEATURES
+**FEATURES**
+
 1.User opens "forgot password" page.
 
 2.The page is loaded displaying an email input, a submit button an login
@@ -24,7 +28,8 @@ FEATURES
 9.Confirmation Message: A confirmation message is displayed to the user, indicating that their password has been successfully reset.
 
 
-PROGRAM FLOW   
+**PROGRAM FLOW** 
+  
 1.User Request for Password Reset: The user initiates the process by requesting a password reset. This can be done by providing their email address or username.
 
 2.Email Verification: The system verifies the user's email address to ensure it's associated with a valid account.
@@ -43,7 +48,8 @@ PROGRAM FLOW
 
 9.Password Reset Confirmation: A confirmation message is displayed to the user, informing them that their password has been successfully reset.
 
-SEQUENCE DIAGRAM
+**SEQUENCE DIAGRAM**
+
 User to UI: Initiate Password Reset
 UI to Backend Server: Request Password Reset
 Backend Server Email Service: Generate Token and Send Email
