@@ -42,7 +42,8 @@ When designing the mobile login landing page, consider the following guidelines:
 
 login page flowchart
 
-![login_page flowchart](https://github.com/tuk-seed/seed-fe-client-mobile/assets/105273670/cf8c2fc4-9c2c-43af-9fed-18d71ebb44b9)
+![login_page flowchart](https://github.com/tuk-seed/seed-fe-client-mobile/assets/105273670/a3b8047f-5e44-41ef-a56b-45b917385242)
+
 
 
 **3. Implementation Steps**
