@@ -1,3 +1,5 @@
+
+![login_page flowchart](https://github.com/tuk-seed/seed-fe-client-mobile/assets/105273670/cf8c2fc4-9c2c-43af-9fed-18d71ebb44b9)
 **Dennis Njoroge Gichuhi. ** SCII/00639/2020****__
 __**Njorogedennis6376@gmail.com**__
 
